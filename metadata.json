@@ -1,0 +1,5 @@
+{
+  "name": "Lightweight Video Downloader",
+  "description": "A web-based video downloader application supporting various platforms.",
+  "requestFramePermissions": []
+}
